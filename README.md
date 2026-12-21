@@ -1,4 +1,4 @@
-# Alan Schaffer
+# Luiz Claudio
 
 Second-Semester ADS Student • Cybersecurity Enthusiast • Linux User
 
@@ -40,4 +40,4 @@ A Debian-inspired Linux terminal simulator built with HTML, CSS and JavaScript.
 
 ## 📫 Contact
 
-📧 alanschaffer@proton.me
+📧 luizcontact0006@gmail.com
