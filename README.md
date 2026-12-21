@@ -1,6 +1,6 @@
 # Luiz Claudio
 
-Second-Semester ADS Student • Cybersecurity Enthusiast • Linux User
+Third-Semester ADS Student • Cybersecurity Enthusiast • Linux User
 
 ## About Me
 
