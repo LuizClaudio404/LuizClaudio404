@@ -6,9 +6,9 @@ Third-Semester ADS Student • Cybersecurity Enthusiast • Linux User
 
 - Second-semester ADS (Information Systems Analysis and Development) student
 - Interested in Cybersecurity and Backend Development
-- Arch Linux and Alpine Linux user
 - Currently completing the Google Cybersecurity Professional Certificate
-- English: B1 
+- English: B1
+- Portuguese: Native
 
 ### 🛠️ Technologies
 
@@ -36,7 +36,7 @@ A Debian-inspired Linux terminal simulator built with HTML, CSS and JavaScript.
 - Cybersecurity
 - Backend Development
 - Networking
-- Linux Security
+- SQL
 
 ## 📫 Contact
 
