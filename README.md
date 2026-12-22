@@ -40,4 +40,4 @@ A Debian-inspired Linux terminal simulator built with HTML, CSS and JavaScript.
 
 ## 📫 Contact
 
-📧 luizcontact0006@gmail.com
+📧 luizclaudio404@proton.me
